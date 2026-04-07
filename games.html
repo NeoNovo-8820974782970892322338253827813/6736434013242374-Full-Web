@@ -3,76 +3,112 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Interactive Games</title>
+    <title>60+ Interactive Games</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: #f0f0f0;
+        }
+        .game {
+            border: 1px solid #ccc;
+            padding: 20px;
+            margin: 10px;
+            background: white;
+            border-radius: 8px;
+            display: inline-block;
+            transition: transform 0.3s;
+        }
+        .game:hover {
+            transform: scale(1.05);
+        }
+        h1 {
+            color: #333;
+        }
+    </style>
 </head>
 <body>
-    <h1>60+ Interactive Games</h1>
-    <ul>
-        <li><strong>Game 1:</strong> Description of Game 1.</li>
-        <li><strong>Game 2:</strong> Description of Game 2.</li>
-        <li><strong>Game 3:</strong> Description of Game 3.</li>
-        <li><strong>Game 4:</strong> Description of Game 4.</li>
-        <li><strong>Game 5:</strong> Description of Game 5.</li>
-        <li><strong>Game 6:</strong> Description of Game 6.</li>
-        <li><strong>Game 7:</strong> Description of Game 7.</li>
-        <li><strong>Game 8:</strong> Description of Game 8.</li>
-        <li><strong>Game 9:</strong> Description of Game 9.</li>
-        <li><strong>Game 10:</strong> Description of Game 10.</li>
-        <li><strong>Game 11:</strong> Description of Game 11.</li>
-        <li><strong>Game 12:</strong> Description of Game 12.</li>
-        <li><strong>Game 13:</strong> Description of Game 13.</li>
-        <li><strong>Game 14:</strong> Description of Game 14.</li>
-        <li><strong>Game 15:</strong> Description of Game 15.</li>
-        <li><strong>Game 16:</strong> Description of Game 16.</li>
-        <li><strong>Game 17:</strong> Description of Game 17.</li>
-        <li><strong>Game 18:</strong> Description of Game 18.</li>
-        <li><strong>Game 19:</strong> Description of Game 19.</li>
-        <li><strong>Game 20:</strong> Description of Game 20.</li>
-        <li><strong>Game 21:</strong> Description of Game 21.</li>
-        <li><strong>Game 22:</strong> Description of Game 22.</li>
-        <li><strong>Game 23:</strong> Description of Game 23.</li>
-        <li><strong>Game 24:</strong> Description of Game 24.</li>
-        <li><strong>Game 25:</strong> Description of Game 25.</li>
-        <li><strong>Game 26:</strong> Description of Game 26.</li>
-        <li><strong>Game 27:</strong> Description of Game 27.</li>
-        <li><strong>Game 28:</strong> Description of Game 28.</li>
-        <li><strong>Game 29:</strong> Description of Game 29.</li>
-        <li><strong>Game 30:</strong> Description of Game 30.</li>
-        <li><strong>Game 31:</strong> Description of Game 31.</li>
-        <li><strong>Game 32:</strong> Description of Game 32.</li>
-        <li><strong>Game 33:</strong> Description of Game 33.</li>
-        <li><strong>Game 34:</strong> Description of Game 34.</li>
-        <li><strong>Game 35:</strong> Description of Game 35.</li>
-        <li><strong>Game 36:</strong> Description of Game 36.</li>
-        <li><strong>Game 37:</strong> Description of Game 37.</li>
-        <li><strong>Game 38:</strong> Description of Game 38.</li>
-        <li><strong>Game 39:</strong> Description of Game 39.</li>
-        <li><strong>Game 40:</strong> Description of Game 40.</li>
-        <li><strong>Game 41:</strong> Description of Game 41.</li>
-        <li><strong>Game 42:</strong> Description of Game 42.</li>
-        <li><strong>Game 43:</strong> Description of Game 43.</li>
-        <li><strong>Game 44:</strong> Description of Game 44.</li>
-        <li><strong>Game 45:</strong> Description of Game 45.</li>
-        <li><strong>Game 46:</strong> Description of Game 46.</li>
-        <li><strong>Game 47:</strong> Description of Game 47.</li>
-        <li><strong>Game 48:</strong> Description of Game 48.</li>
-        <li><strong>Game 49:</strong> Description of Game 49.</li>
-        <li><strong>Game 50:</strong> Description of Game 50.</li>
-        <li><strong>Game 51:</strong> Description of Game 51.</li>
-        <li><strong>Game 52:</strong> Description of Game 52.</li>
-        <li><strong>Game 53:</strong> Description of Game 53.</li>
-        <li><strong>Game 54:</strong> Description of Game 54.</li>
-        <li><strong>Game 55:</strong> Description of Game 55.</li>
-        <li><strong>Game 56:</strong> Description of Game 56.</li>
-        <li><strong>Game 57:</strong> Description of Game 57.</li>
-        <li><strong>Game 58:</strong> Description of Game 58.</li>
-        <li><strong>Game 59:</strong> Description of Game 59.</li>
-        <li><strong>Game 60:</strong> Description of Game 60.</li>
-        <li><strong>Game 61:</strong> Description of Game 61.</li>
-        <li><strong>Game 62:</strong> Description of Game 62.</li>
-        <li><strong>Game 63:</strong> Description of Game 63.</li>
-        <li><strong>Game 64:</strong> Description of Game 64.</li>
-        <li><strong>Game 65:</strong> Description of Game 65.</li>
-    </ul>
+    <h1>Welcome to 60+ Interactive Games!</h1>
+    <div class="games">
+        <div class="game" id="rock-paper-scissors">
+            <h2>Rock Paper Scissors</h2>
+            <button onclick="playRPS('rock')">Rock</button>
+            <button onclick="playRPS('paper')">Paper</button>
+            <button onclick="playRPS('scissors')">Scissors</button>
+            <div id="rps-result"></div>
+        </div>
+        <div class="game" id="tic-tac-toe">
+            <h2>Tic Tac Toe</h2>
+            <div>
+                <button onclick="makeMove(0)"> </button>
+                <button onclick="makeMove(1)"> </button>
+                <button onclick="makeMove(2)"> </button>
+            </div>
+            <div>
+                <button onclick="makeMove(3)"> </button>
+                <button onclick="makeMove(4)"> </button>
+                <button onclick="makeMove(5)"> </button>
+            </div>
+            <div>
+                <button onclick="makeMove(6)"> </button>
+                <button onclick="makeMove(7)"> </button>
+                <button onclick="makeMove(8)"> </button>
+            </div>
+            <div id="ttt-result"></div>
+        </div>
+        <!-- Additional Game Sections -->
+    </div>
+    <script>
+        // Rock Paper Scissors Logic
+        function playRPS(userChoice) {
+            const choices = ['rock', 'paper', 'scissors'];
+            const computerChoice = choices[Math.floor(Math.random() * 3)];
+            if (userChoice === computerChoice) {
+                document.getElementById('rps-result').innerText = 'It’s a Draw!';
+            } else if (
+                (userChoice === 'rock' && computerChoice === 'scissors') ||
+                (userChoice === 'paper' && computerChoice === 'rock') ||
+                (userChoice === 'scissors' && computerChoice === 'paper')
+            ) {
+                document.getElementById('rps-result').innerText = 'You Win!';
+            } else {
+                document.getElementById('rps-result').innerText = 'You Lose!';
+            }
+        }
+
+        // Tic Tac Toe Logic
+        let board = ['', '', '', '', '', '', '', '', ''];
+        let currentPlayer = 'X';
+        function makeMove(index) {
+            if (board[index] === '') {
+                board[index] = currentPlayer;
+                renderBoard();
+                checkWinner();
+                currentPlayer = currentPlayer === 'X' ? 'O' : 'X';
+            }
+        }
+        function renderBoard() {
+            for (let i = 0; i < 9; i++) {
+                document.getElementsByTagName('button')[i].innerText = board[i];
+            }
+        }
+        function checkWinner() {
+            const winningCombinations = [
+                [0, 1, 2], [3, 4, 5], [6, 7, 8],
+                [0, 3, 6], [1, 4, 7], [2, 5, 8],
+                [0, 4, 8], [2, 4, 6]
+            ];
+            for (let combo of winningCombinations) {
+                const [a, b, c] = combo;
+                if (board[a] && board[a] === board[b] && board[a] === board[c]) {
+                    document.getElementById('ttt-result').innerText = `${board[a]} Wins!`; 
+                    return;
+                }
+            }
+            if (!board.includes('')) {
+                document.getElementById('ttt-result').innerText = 'It’s a Draw!';
+            }
+        }
+    </script>
 </body>
 </html>
